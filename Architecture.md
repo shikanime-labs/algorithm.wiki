@@ -2,7 +2,9 @@
 
 # Algorithm — Architecture
 
-Polyglot workspace; each `algorithm-<lang>/` directory is a self-contained
+## Workbenches
+
+Polyglot workspace. Each `algorithm-<lang>/` directory is a self-contained
 workbench with its own README, toolchain, and tests.
 
 | Workbench              | Language   | Toolchain                 |
@@ -13,14 +15,14 @@ workbench with its own README, toolchain, and tests.
 | `algorithm-elixir/`    | Elixir     | mix                       |
 | `algorithm-javascript/`| TypeScript | vitest                    |
 
-## Challenge organization
+## Challenge Organization
 
 Per-language `src/` directories hold implementations grouped by source and
-year, e.g. `algorithm-cc/src/adventofcode2015/` and
-`algorithm-cc/src/adventofcode2022/`, one file per puzzle (with `_part_two`
-variants). Puzzle inputs live under `algorithm-cc/share/<source><year>/<puzzle>/input`.
+year, for example `algorithm-cc/src/adventofcode2015/` and
+`algorithm-cc/src/adventofcode2022/`, one file per puzzle with `_part_two`
+variants. Puzzle inputs live under `algorithm-cc/share/<source><year>/<puzzle>/input`.
 
 ## CI
 
-`.github/workflows/test.yaml` runs language test suites; the devenv shell
-(`direnv allow` / `nix develop`) provides all toolchains.
+`.github/workflows/test.yaml` runs language test suites. The devenv shell
+provides all toolchains. Enter it with `direnv allow` or `nix develop`.
