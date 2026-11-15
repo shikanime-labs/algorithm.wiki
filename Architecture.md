@@ -26,3 +26,9 @@ variants. Puzzle inputs live under `algorithm-cc/share/<source><year>/<puzzle>/i
 
 `.github/workflows/test.yaml` runs language test suites. The devenv shell
 provides all toolchains. Enter it with `direnv allow` or `nix develop`.
+
+## Contribution
+
+Pull requests follow the org default template defined in
+[shikanime-labs/.github](https://github.com/shikanime-labs/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md).
+The repository carries no local template.
