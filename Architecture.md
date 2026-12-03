@@ -32,3 +32,9 @@ provides all toolchains. Enter it with `direnv allow` or `nix develop`.
 Pull requests follow the org default template defined in
 [shikanime-labs/.github](https://github.com/shikanime-labs/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md).
 The repository carries no local template.
+
+On bot-authored PRs the reviewer takes the lead: a bot author never
+acts on review comments, so the verdict is applied at review time —
+clean PRs merge, broken ones get fixed or closed — instead of
+commenting and waiting. The doctrine lives in the repo
+[`AGENTS.md`](https://github.com/shikanime-labs/algorithm/blob/main/AGENTS.md).
